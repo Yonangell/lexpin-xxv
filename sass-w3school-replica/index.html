@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>W3School Mini</title>
+    <link rel="stylesheet" href="./css/main.css" />
+  </head>
+  <body>
+    <header class="header">
+      <nav id="header-content" aria-label="Primary navigation">
+        <div class="header__left">
+          <a class="logo" href="/" aria-label="W3School Mini homepage">
+            <img src="./assets/W3Schools_logo.svg" alt="Logo" />
+          </a>
+
+          <button
+            id="btn-menu"
+            class="btn btn--outline"
+            type="button"
+            aria-expanded="false"
+            aria-controls="main-nav">
+            Menu 🠻
+          </button>
+
+          <ul id="main-nav" class="nav header__nav" role="menu">
+            <li role="none">
+              <a role="menuitem" href="#">Tutorials 🠻</a>
+            </li>
+            <li role="none">
+              <a role="menuitem" href="#">References 🠻</a>
+            </li>
+            <li role="none">
+              <a role="menuitem" href="#">Exercises 🠻</a>
+            </li>
+            <li id="a-certificates" role="none">
+              <a role="menuitem" href="#">Certificates 🠻</a>
+            </li>
+          </ul>
+
+          <button
+            id="btn-search"
+            class="btn btn--outline"
+            type="button"
+            aria-label="Search">
+            <img
+              src="./assets/svg/magnifying-glass.svg"
+              alt="Search"
+              class="ico" />
+          </button>
+          <div id="search-bar">
+            <input
+              type="text"
+              id="input-search"
+              class="input input--search"
+              placeholder="Search..." />
+            <img
+              src="./assets/svg/magnifying-glass.svg"
+              alt="Search"
+              class="ico" />
+          </div>
+
+          <button id="btn-more" class="btn btn--outline" type="button">
+            <img src="./assets/svg/dots.svg" alt="More" class="ico" />
+          </button>
+        </div>
+
+        <div class="header__right">
+          <div>
+            <button id="btn-upgrade" class="btn btn--outline" type="button">
+              <img src="./assets/svg/sparkles.svg" alt="Upgrade" class="ico" />
+              Upgrade
+            </button>
+            <button id="btn-certified" class="btn btn--outline" type="button">
+              <img
+                src="./assets/svg/cart.svg"
+                alt="Get Certified"
+                class="ico" />
+              Get Certified
+            </button>
+          </div>
+          <button id="btn-signin" class="btn btn--primary" type="button">
+            <img src="./assets/svg/user.svg" alt="Sign in" class="ico" />
+            Sign in
+          </button>
+        </div>
+      </nav>
+
+      <nav id="subheader-content" aria-label="Secondary navigation">
+        <div id="subnav-navigation-left">
+          <a
+            href="#"
+            aria-expanded="false"
+            aria-controls="subnav-list">
+            <img src="./assets/svg/chevron-left.svg" alt="Left" class="ico" />
+          </a>
+        </div>
+        <ul id="subnav-list" class="subnav__list">
+          <li id="subnav-menu">
+            <a
+              href="#"
+              aria-expanded="false"
+              aria-controls="subnav-list">
+              <img src="./assets/svg/menu.svg" alt="Menu" class="ico" />
+            </a>
+          </li>
+          <li><a href="#">HTML</a></li>
+          <li><a href="#">CSS</a></li>
+          <li><a href="#">JAVASCRIPT</a></li>
+          <li><a href="#">SQL</a></li>
+          <li><a href="#">PYTHON</a></li>
+          <li><a href="#">JAVA</a></li>
+          <li><a href="#">PHP</a></li>
+          <li><a href="#">HOW TO</a></li>
+          <li><a href="#">W3.CSS</a></li>
+          <li><a href="#">C</a></li>
+          <li><a href="#">C++</a></li>
+          <li><a href="#">C#</a></li>
+          <li><a href="#">BOOTSTRAP</a></li>
+          <li><a href="#">REACT</a></li>
+          <li><a href="#">MYSQL</a></li>
+          <li><a href="#">JQUERY</a></li>
+          <li><a href="#">EXCEL</a></li>
+          <li><a href="#">XML</a></li>
+          <li><a href="#">DJANGO</a></li>
+          <li><a href="#">NUMPY</a></li>
+          <li><a href="#">PANDAS</a></li>
+        </ul>
+        <div id="subnav-navigation-right">
+          <a
+            href="#"
+            aria-expanded="false"
+            aria-controls="subnav-list">
+            <img src="./assets/svg/chevron-right.svg" alt="Right" class="ico" />
+          </a>
+        </div>
+      </nav>
+    </header>
+
+    <div class="wrapper">
+      <aside class="sidebar sidebar--left" aria-label="Primary sidebar">
+        <ul>
+          <li><a href="#">Link</a></li>
+          <li><a href="#">Link</a></li>
+          <li><a href="#">Link</a></li>
+          <li><a href="#">Link</a></li>
+          <li><a href="#">Link</a></li>
+        </ul>
+      </aside>
+
+      <main id="main" class="main-content" tabindex="-1">
+        <h1>W3School Mini</h1>
+        <p>I'm a sad replica. I'm mini. Don't judge me</p>
+
+        <div class="nav-controls">
+          <button class="prev-btn btn" type="button">Prev</button>
+          <button class="next-btn btn" type="button">Next</button>
+        </div>
+
+        <div class="content-block">
+          <h2>Content Block</h2>
+          <p>
+            Lorem ipsum, dolor sit amet consectetur adipisicing elit. Maxime
+            exercitationem illo beatae ab voluptates quos voluptate minima
+            mollitia ipsum ut facilis, nulla porro reiciendis. Praesentium
+            itaque animi odit voluptates iure?
+          </p>
+        </div>
+
+        <div class="content-block">
+          <h2>Content Block</h2>
+          <p>
+            Lorem ipsum, dolor sit amet consectetur adipisicing elit. Maxime
+            exercitationem illo beatae ab voluptates quos voluptate minima
+            mollitia ipsum ut facilis, nulla porro reiciendis. Praesentium
+            itaque animi odit voluptates iure?
+          </p>
+        </div>
+
+        <div class="content-block">
+          <h2>Content Block</h2>
+          <p>
+            Lorem ipsum, dolor sit amet consectetur adipisicing elit. Maxime
+            exercitationem illo beatae ab voluptates quos voluptate minima
+            mollitia ipsum ut facilis, nulla porro reiciendis. Praesentium
+            itaque animi odit voluptates iure?
+          </p>
+        </div>
+
+        <div class="content-block">
+          <h2>Content Block</h2>
+          <p>
+            Lorem ipsum, dolor sit amet consectetur adipisicing elit. Maxime
+            exercitationem illo beatae ab voluptates quos voluptate minima
+            mollitia ipsum ut facilis, nulla porro reiciendis. Praesentium
+            itaque animi odit voluptates iure?
+          </p>
+        </div>
+
+        <div class="content-block">
+          <h2>Content Block</h2>
+          <p>
+            Lorem ipsum, dolor sit amet consectetur adipisicing elit. Maxime
+            exercitationem illo beatae ab voluptates quos voluptate minima
+            mollitia ipsum ut facilis, nulla porro reiciendis. Praesentium
+            itaque animi odit voluptates iure?
+          </p>
+        </div>
+
+        <div class="content-block">
+          <h2>Content Block</h2>
+          <p>
+            Lorem ipsum, dolor sit amet consectetur adipisicing elit. Maxime
+            exercitationem illo beatae ab voluptates quos voluptate minima
+            mollitia ipsum ut facilis, nulla porro reiciendis. Praesentium
+            itaque animi odit voluptates iure?
+          </p>
+        </div>
+
+        <div class="content-block">
+          <h2>Content Block</h2>
+          <p>
+            Lorem ipsum, dolor sit amet consectetur adipisicing elit. Maxime
+            exercitationem illo beatae ab voluptates quos voluptate minima
+            mollitia ipsum ut facilis, nulla porro reiciendis. Praesentium
+            itaque animi odit voluptates iure?
+          </p>
+        </div>
+
+        <div class="content-block">
+          <h2>Content Block</h2>
+          <p>
+            Lorem ipsum, dolor sit amet consectetur adipisicing elit. Maxime
+            exercitationem illo beatae ab voluptates quos voluptate minima
+            mollitia ipsum ut facilis, nulla porro reiciendis. Praesentium
+            itaque animi odit voluptates iure?
+          </p>
+        </div>
+      </main>
+
+      <aside class="sidebar sidebar--right" aria-label="Secondary sidebar">
+        <p>Ads goes here :)</p>
+      </aside>
+    </div>
+  </body>
+</html>
